@@ -1,7 +1,15 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-10T09:55:52.783Z",
+  "updatedAt": "2026-12-10T12:09:59.038Z",
   "files": {
+    "ffbf4457b6fd288b2b354560cb000cb2ea81dda1307aced6818f80d9e80d5c11": {
+      "path": "ffbf4457b6fd288b2b354560cb000cb2ea81dda1307aced6818f80d9e80d5c11.json",
+      "size": 407613,
+      "tables": 126,
+      "views": 64,
+      "enums": 46,
+      "postgres": "17.11"
+    },
     "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450": {
       "path": "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450.json",
       "size": 451413,
@@ -129,17 +137,22 @@
       "views": 64,
       "enums": 46,
       "postgres": "17.11"
-    },
-    "ffbf4457b6fd288b2b354560cb000cb2ea81dda1307aced6818f80d9e80d5c11": {
-      "path": "ffbf4457b6fd288b2b354560cb000cb2ea81dda1307aced6818f80d9e80d5c11.json",
-      "size": 407613,
-      "tables": 126,
-      "views": 64,
-      "enums": 46,
-      "postgres": "17.11"
     }
   },
   "versions": [
+    {
+      "key": "v3.4.0",
+      "kind": "release",
+      "ref": "v3.4.0",
+      "refType": "tag",
+      "commit": null,
+      "pr": null,
+      "server": null,
+      "appVersion": "3.4.0",
+      "at": "2026-11-11T01:33:19.026Z",
+      "runUrl": null,
+      "sha256": "ffbf4457b6fd288b2b354560cb000cb2ea81dda1307aced6818f80d9e80d5c11"
+    },
     {
       "key": "develop",
       "kind": "develop",
@@ -149,7 +162,7 @@
       "pr": null,
       "server": null,
       "appVersion": "3.6.0",
-      "at": "2026-12-10T09:55:52.783Z",
+      "at": "2026-12-10T12:09:59.038Z",
       "runUrl": null,
       "sha256": "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450"
     },
@@ -516,19 +529,6 @@
       "at": "2026-11-11T01:37:42.217Z",
       "runUrl": null,
       "sha256": "070900edca48a552bd20668c9c248a8d713ec4e695b0f176e05d7decc6055250"
-    },
-    {
-      "key": "v3.4.0",
-      "kind": "release",
-      "ref": "v3.4.0",
-      "refType": "tag",
-      "commit": null,
-      "pr": null,
-      "server": null,
-      "appVersion": "3.4.0",
-      "at": "2026-11-11T01:33:19.026Z",
-      "runUrl": null,
-      "sha256": "ffbf4457b6fd288b2b354560cb000cb2ea81dda1307aced6818f80d9e80d5c11"
     }
   ]
 }
