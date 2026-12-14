@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-11T07:42:53.313Z",
+  "updatedAt": "2026-12-14T00:05:15.899Z",
   "files": {
-    "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450": {
-      "path": "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450.json",
-      "size": 451413,
+    "d5bca257a466d457062f934a4159230dc8eda1f14d3b4b1324448525e3747681": {
+      "path": "d5bca257a466d457062f934a4159230dc8eda1f14d3b4b1324448525e3747681.json",
+      "size": 451556,
       "tables": 136,
       "views": 69,
       "enums": 46,
@@ -17,6 +17,14 @@
       "views": 64,
       "enums": 46,
       "postgres": "17.11"
+    },
+    "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450": {
+      "path": "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450.json",
+      "size": 451413,
+      "tables": 136,
+      "views": 69,
+      "enums": 46,
+      "postgres": "17.12"
     },
     "1c28d28eff18b895b3d6f4c1d15b04b192bb7b77116c1cfb3c33175d08dd8040": {
       "path": "1c28d28eff18b895b3d6f4c1d15b04b192bb7b77116c1cfb3c33175d08dd8040.json",
@@ -149,9 +157,9 @@
       "pr": null,
       "server": null,
       "appVersion": "3.6.0",
-      "at": "2026-12-11T07:42:53.313Z",
+      "at": "2026-12-14T00:05:15.899Z",
       "runUrl": null,
-      "sha256": "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450"
+      "sha256": "d5bca257a466d457062f934a4159230dc8eda1f14d3b4b1324448525e3747681"
     },
     {
       "key": "v3.4.0",
