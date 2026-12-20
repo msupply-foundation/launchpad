@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-18T08:15:23.050Z",
+  "updatedAt": "2026-12-20T20:54:07.638Z",
   "files": {
-    "53cd6beb2ab4f7cfd0626abef161f059bde81fb219b860362e3dbbe75fdb68b3": {
-      "path": "53cd6beb2ab4f7cfd0626abef161f059bde81fb219b860362e3dbbe75fdb68b3.json",
-      "size": 451451,
+    "3b6e37213a342620f8c6bfe7e14eb655d433b069c210e59992dd2d4d59907490": {
+      "path": "3b6e37213a342620f8c6bfe7e14eb655d433b069c210e59992dd2d4d59907490.json",
+      "size": 451581,
       "tables": 136,
       "views": 69,
       "enums": 46,
@@ -157,9 +157,9 @@
       "pr": null,
       "server": null,
       "appVersion": "3.6.0",
-      "at": "2026-12-18T08:15:23.050Z",
+      "at": "2026-12-20T20:54:07.638Z",
       "runUrl": null,
-      "sha256": "53cd6beb2ab4f7cfd0626abef161f059bde81fb219b860362e3dbbe75fdb68b3"
+      "sha256": "3b6e37213a342620f8c6bfe7e14eb655d433b069c210e59992dd2d4d59907490"
     },
     {
       "key": "v3.4.0",
