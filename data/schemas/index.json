@@ -1,20 +1,20 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-21T02:14:27.752Z",
+  "updatedAt": "2026-12-21T04:48:59.021Z",
   "files": {
-    "65ece8fecad3f17721953378b84dce6b7cae2a84943bdfa8f415fbe22bfdccfe": {
-      "path": "65ece8fecad3f17721953378b84dce6b7cae2a84943bdfa8f415fbe22bfdccfe.json",
-      "size": 407679,
-      "tables": 126,
-      "views": 64,
-      "enums": 46,
-      "postgres": "17.12"
-    },
     "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6": {
       "path": "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6.json",
       "size": 451752,
       "tables": 136,
       "views": 69,
+      "enums": 46,
+      "postgres": "17.12"
+    },
+    "65ece8fecad3f17721953378b84dce6b7cae2a84943bdfa8f415fbe22bfdccfe": {
+      "path": "65ece8fecad3f17721953378b84dce6b7cae2a84943bdfa8f415fbe22bfdccfe.json",
+      "size": 407679,
+      "tables": 126,
+      "views": 64,
       "enums": 46,
       "postgres": "17.12"
     },
@@ -157,6 +157,19 @@
   },
   "versions": [
     {
+      "key": "develop",
+      "kind": "develop",
+      "ref": "develop",
+      "refType": "branch",
+      "commit": null,
+      "pr": null,
+      "server": null,
+      "appVersion": "3.6.0",
+      "at": "2026-12-21T04:48:59.021Z",
+      "runUrl": null,
+      "sha256": "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6"
+    },
+    {
       "key": "v3.4.3",
       "kind": "release",
       "ref": "v3.4.3",
@@ -168,19 +181,6 @@
       "at": "2026-12-21T02:14:27.752Z",
       "runUrl": null,
       "sha256": "65ece8fecad3f17721953378b84dce6b7cae2a84943bdfa8f415fbe22bfdccfe"
-    },
-    {
-      "key": "develop",
-      "kind": "develop",
-      "ref": "develop",
-      "refType": "branch",
-      "commit": null,
-      "pr": null,
-      "server": null,
-      "appVersion": "3.6.0",
-      "at": "2026-12-20T23:58:07.810Z",
-      "runUrl": null,
-      "sha256": "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6"
     },
     {
       "key": "v3.4.0",
