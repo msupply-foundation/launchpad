@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-22T03:09:10.455Z",
+  "updatedAt": "2026-12-22T06:39:34.607Z",
   "files": {
-    "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450": {
-      "path": "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450.json",
-      "size": 451413,
+    "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6": {
+      "path": "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6.json",
+      "size": 451752,
       "tables": 136,
       "views": 69,
       "enums": 46,
       "postgres": "17.12"
     },
-    "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6": {
-      "path": "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6.json",
-      "size": 451752,
+    "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450": {
+      "path": "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450.json",
+      "size": 451413,
       "tables": 136,
       "views": 69,
       "enums": 46,
@@ -157,6 +157,19 @@
   },
   "versions": [
     {
+      "key": "develop",
+      "kind": "develop",
+      "ref": "develop",
+      "refType": "branch",
+      "commit": null,
+      "pr": null,
+      "server": null,
+      "appVersion": "3.6.0",
+      "at": "2026-12-22T06:39:34.607Z",
+      "runUrl": null,
+      "sha256": "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6"
+    },
+    {
       "key": "v3.5.0",
       "kind": "release",
       "ref": "v3.5.0",
@@ -168,19 +181,6 @@
       "at": "2026-12-09T11:37:22.096Z",
       "runUrl": null,
       "sha256": "206ea6b8218451c4ee1f98405df367de0310895062685692a05bd726441cc450"
-    },
-    {
-      "key": "develop",
-      "kind": "develop",
-      "ref": "develop",
-      "refType": "branch",
-      "commit": null,
-      "pr": null,
-      "server": null,
-      "appVersion": "3.6.0",
-      "at": "2026-12-22T03:09:10.455Z",
-      "runUrl": null,
-      "sha256": "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6"
     },
     {
       "key": "v3.4.3",
