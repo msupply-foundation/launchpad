@@ -1,7 +1,15 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-22T23:18:08.251Z",
+  "updatedAt": "2026-12-23T01:23:28.965Z",
   "files": {
+    "4ca19dc411253454f7e8600e6091307ca5a5af68d41a4d1f56b1cb23401dc988": {
+      "path": "4ca19dc411253454f7e8600e6091307ca5a5af68d41a4d1f56b1cb23401dc988.json",
+      "size": 451479,
+      "tables": 136,
+      "views": 69,
+      "enums": 46,
+      "postgres": "17.12"
+    },
     "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6": {
       "path": "5d762c665c103f7d70bbb4afb1eed60dc8ec59c9cb87cab1b6df1614cec85eb6.json",
       "size": 451752,
@@ -156,6 +164,19 @@
     }
   },
   "versions": [
+    {
+      "key": "v3.5.1",
+      "kind": "release",
+      "ref": "v3.5.1",
+      "refType": "tag",
+      "commit": null,
+      "pr": null,
+      "server": null,
+      "appVersion": "3.5.1",
+      "at": "2026-12-23T01:23:28.965Z",
+      "runUrl": null,
+      "sha256": "4ca19dc411253454f7e8600e6091307ca5a5af68d41a4d1f56b1cb23401dc988"
+    },
     {
       "key": "develop",
       "kind": "develop",
